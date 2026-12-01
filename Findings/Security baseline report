@@ -1,1 +1,184 @@
+Linux System Reconnaissance & Security Baseline Assessment Report
 
+1. Introduction
+
+This report documents the findings from a basic Linux system reconnaissance and security baseline assessment conducted using Kali Linux in an Oracle VirtualBox environment.
+
+The assessment focused on understanding the system configuration, user accounts, file permissions, resource utilisation, network settings and running processes.
+
+2. System Identification
+
+The following commands were used to identify the system:
+
+whoami
+
+hostname
+
+uname -a
+
+cat /etc/os-release
+
+Observations:
+
+Current user: [Enter actual username]
+
+Hostname: [Enter hostname]
+
+Operating system: Kali Linux
+
+Kernel version: [Enter kernel version]
+
+Security relevance:
+
+Identifying the operating system and kernel version helps establish the system's configuration and supports vulnerability and patch management activities.
+
+3. User Account Management
+
+Additional user account management activities were performed.
+
+Activities completed:
+
+Created an additional user account named Jennylove.
+
+Granted Jennylove administrative privileges through the sudo group.
+
+Created a temporary administrator account named tempadmin to facilitate account management.
+
+Inspected user account information and group memberships.
+
+Commands used:
+
+sudo adduser Jennylove
+
+sudo usermod -aG sudo Jennylove
+
+id Jennylove
+
+groups Jennylove
+
+getent passwd Jennylove
+
+Observations:
+
+The additional user account was successfully created and granted administrative privileges.
+
+Security relevance:
+
+Administrative privileges provide access to sensitive system-level operations. Such privileges should only be assigned to authorised users.
+
+The principle of least privilege should be followed to minimise unnecessary administrative access.
+
+4. File and Directory Permissions
+
+Command used:
+
+ls -la
+
+Observations:
+[Document the file permissions, ownership and directory information displayed in your terminal.]
+
+Security relevance:
+
+File permissions determine who can read, write or execute files. Inappropriate permissions may expose sensitive information or allow unauthorised modifications.
+
+5. System Resource Assessment
+
+Commands used:
+
+df -h
+
+free -h
+
+uptime
+
+Observations:
+
+Disk utilisation: [Enter actual observation]
+
+Memory utilisation: [Enter actual observation]
+
+System uptime: [Enter actual observation]
+
+Security relevance:
+
+Monitoring system resources helps identify unusual consumption, potential resource exhaustion and performance issues that may require further investigation.
+
+6. Network Assessment
+
+Commands used:
+
+ip a
+
+ip route
+
+ss -tulnp
+
+Observations:
+
+Network interfaces: [Document identified interfaces]
+
+IP configuration: [Document assigned IP addresses]
+
+Routing information: [Document default gateway, if present]
+
+Listening ports: [Document ports observed]
+
+Security relevance:
+
+Network inspection helps establish how an endpoint communicates with other systems and identifies listening services that may require security review.
+
+7. Running Process Assessment
+
+Command used:
+
+ps aux
+
+Observations:
+
+[Document notable processes observed. Include their process IDs and associated users where relevant.]
+
+Security relevance:
+
+Monitoring running processes helps identify unfamiliar or potentially suspicious activity that may require further investigation.
+
+8. Security Observations and Recommendations
+
+Based on the assessment activities, the following security considerations were identified:
+
+Administrative privileges should be restricted to authorised accounts.
+
+User accounts and group memberships should be reviewed regularly.
+
+File and directory permissions should follow the principle of least privilege.
+
+Listening network services should be reviewed to ensure only necessary services are exposed.
+
+Running processes should be monitored for unusual activity.
+
+System resources should be monitored to identify abnormal utilisation.
+
+These are security recommendations, not confirmed vulnerabilities.
+
+9. Conclusion
+
+The practical exercise provided hands-on experience in Linux system reconnaissance, user account management, endpoint visibility, resource monitoring and network inspection.
+
+The assessment established familiarity with essential Linux commands and demonstrated how system information can support basic security monitoring and risk identification.
+
+Further investigation would be required to determine whether any specific security weaknesses exist.
+
+10. Learning Outcomes
+
+Linux command-line navigation and administration.
+
+User account creation and privilege management.
+
+Understanding file permissions.
+
+System resource monitoring.
+
+Network interface and listening port inspection.
+
+Running process investigation.
+
+Security observation and technical documentation.
