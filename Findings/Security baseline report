@@ -20,9 +20,9 @@ cat /etc/os-release
 
 Observations:
 
-Current user: [Enter actual username]
+Current user: [kali]
 
-Hostname: [Enter hostname]
+Hostname: [kali]
 
 Operating system: Kali Linux
 
