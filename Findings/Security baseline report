@@ -20,13 +20,13 @@ cat /etc/os-release
 
 Observations:
 
-Current user: [kali]
+Current user: kali
 
-Hostname: [kali]
+Hostname: kali
 
-Operating system: Kali Linux
+Operating system: Kali GNU/Linux Rolling 2026.3
 
-Kernel version: [Enter kernel version]
+Kernel version: Linux kali 7.2.15+kali-amd64
 
 Security relevance:
 
@@ -93,11 +93,15 @@ uptime
 
 Observations:
 
-Disk utilisation: [Enter actual observation]
+- Disk utilisation:  /dev/sda1: 79G Size, 18G Used, 58G Avail, 24% Use%, Mounted on /
 
-Memory utilisation: [Enter actual observation]
+Screenshots: 238G Size, 179G Used, 60G Avail, 76% Use%, Mounted on /media/sf_Screenshots
 
-System uptime: [Enter actual observation]
+- Memory utilisation: Mem: 3.8Gi total, 1.1Gi used, 1.9Gi free, 37Mi shared, 1.0Gi buff/cache, 2.7Gi available
+
+Swap: 953Mi total, 0B used, 953Mi free
+
+- System uptime: 1:19 (1 hour, 19 minutes), with 1 user and load average 0.42, 0.46, 0.45
 
 Security relevance:
 
@@ -115,13 +119,15 @@ ss -tulnp
 
 Observations:
 
-Network interfaces: [Document identified interfaces]
+- Network interfaces: lo: Loopback interface (<LOOPBACK,UP,LOWER_UP>), mtu 65536, qdisc noqueue, state UNKNOWN, group default, qlen 1000, link/loopback 00:00:00:00:00:00 (brd 00:00:00:00:00:00)
 
-IP configuration: [Document assigned IP addresses]
+eth0: Ethernet interface (<BROADCAST,MULTICAST,UP,LOWER_UP>), mtu 1500, qdisc fq_codel, state UP, group default, qlen 1000, link/ether 08:00:27:c3:fb:76 (brd ff:ff:ff:ff:ff:ff)   
 
-Routing information: [Document default gateway, if present]
+Routing information: Default gateway via 10.0.2.2 on eth0 (proto dhcp, source 10.0.2.15, metric 100)
 
-Listening ports: [Document ports observed]
+Direct subnet route 10.0.2.0/24 on eth0 (proto kernel, scope link, source 10.0.2.15, metric 100)
+
+Listening ports: The screenshot shows no listening TCP or UDP socket rows listed.
 
 Security relevance:
 
